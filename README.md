@@ -85,7 +85,6 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 <img width="1536" height="1536" alt="WhatsApp Image 2026-12-06 at 3 03 26 PM" src="https://github.com/user-attachments/assets/bc0c6e12-9c2e-41ad-9f01-463b317e6104" />
 
-
 ## RESULT
 
 Thus, the characteristics of the LVDT were obtained using the Virtual Lab. The output voltage varies linearly with the displacement of the core in both positive and negative directions over a limited range, with a small residual voltage at the null position.
